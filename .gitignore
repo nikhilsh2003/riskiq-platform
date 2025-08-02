@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.ipynb_checkpoints
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+env/
+venv/
+ENV/
+.venv/
+*.log
+*.sqlite3
+*.db
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.rds
+
+# Airflow
+airflow.cfg
+airflow.db
+logs/
+dags/__pycache__/
+*.airflow
+
+# Secrets
+*.env
+.env.*
+secrets/
+config.json
+credentials.json
+*.key
+*.pem
+*.p12
+
+# GCP
+.gcloud/
+*.tar.gz
+*.json
+
+# System/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Coverage
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+.cache/
+
+# Testing
+.pytest_cache/
+nosetests.xml
+test-results/
